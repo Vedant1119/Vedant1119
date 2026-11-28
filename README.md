@@ -2,7 +2,7 @@
   <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:1E3A8A,100:2563EB&height=200&section=header&text=Vedant%20Madankar&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Computer%20Vision%20%7C%20Deep%20Learning%20%7C%20Generative%20AI&descAlignY=60&descSize=17" alt="Header Banner" />
 
   <a href="https://github.com/Vedant1119">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=38BDF8&center=true&vCenter=true&width=620&lines=Building+Computer+Vision+%26+Perception+Pipelines;Working+with+LLMs%2C+Generative+AI+%26+RL;Deploying+End-to-End+ML+and+Data+Systems" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=38BDF8&center=true&vCenter=true&width=620&lines=Building+Computer+Vision+%26Pipelines;Working+with+LLMs%2C+Generative+AI+%26+Agentic+AI;Deploying+End-to-End+ML+and+Data+Systems" alt="Typing SVG" />
   </a>
 
   <br />
